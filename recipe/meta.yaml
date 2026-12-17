@@ -3,7 +3,7 @@
 
 package:
   name: r-dashboardthemes
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cc80bcd4b66d2418fe08636a25425083574d406e4bd9dfa8d170663aeb23717a
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
